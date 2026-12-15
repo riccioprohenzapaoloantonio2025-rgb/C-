@@ -9,6 +9,6 @@ int main(void) {
     printf ("Inserisci il terzo numero\n");
     scanf ("%f", &c);
     media = (a+b+c)/3;
-    printf ("la media tra %f, %f, %f è %f\n", a, b, c, media);
+    printf ("la media tra %f, %f, %f è %f", a, b, c, media);
     return 0;
 }
