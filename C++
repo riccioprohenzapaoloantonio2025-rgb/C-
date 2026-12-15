@@ -14,5 +14,5 @@ int main() {
     cin >> c;
     
     media = (a+b+c)/3;
-    cout << "La media tra " << a << "," << b << "," << c << " " << "é " << media;
+    cout << "La media tra " << a << ", " << b << ", " << c << " " << "é " << media;
 }
