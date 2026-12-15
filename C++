@@ -4,15 +4,15 @@ using namespace std;
 int main() {
     float a,b,c,media;
     
-    cout << "Inserisci il primo numero" << endl;
+    cout << "Inserisci il primo numero\n";
     cin >> a;
     
-    cout << "Inserisci il secondo numero" << endl;
+    cout << "Inserisci il secondo numero\n";
     cin >> b;
     
-    cout << "Inserisci il terzo numero" << endl;
+    cout << "Inserisci il terzo numero\n";
     cin >> c;
     
     media = (a+b+c)/3;
-    cout << "La media di " << a << " " << b << " " << c << " " << "é " << media;
+    cout << "La media tra " << a << "," << b << "," << c << " " << "é " << media;
 }
