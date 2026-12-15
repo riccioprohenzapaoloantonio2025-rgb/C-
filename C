@@ -1,7 +1,7 @@
 #include <stdio.h>
 
 int main(void) {
-    float a,b,c,media;
+    float a, b, c, media;
     printf ("Inserisci il primo numero\n");
     scanf ("%f", &a);
     printf ("Inserisci il secondo numero\n");
