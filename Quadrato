@@ -6,6 +6,6 @@ int main(void) {
     scanf ("%d", &l);
     a = l*l;
     p = l*4;
-    printf ("L'area del quadrato è %d e il perimetro del quadrato è %d", a, p);
+    printf ("L'area del quadrato è %d cmq e il perimetro del quadrato è %d cm", a, p);
     return 0;
 }
