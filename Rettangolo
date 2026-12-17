@@ -1,0 +1,13 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    int b, h, a, p;
+    cout << "Inserisci la base\n";
+    cin >> b;
+    cout << "Inserisci l'altezza\n";
+    cin >> h;
+    a = b*h;
+    p = (b*2)+(h*2);
+    cout << "L'area del rettangolo è " << a << " " << "cmq " << "e il perimetro del retangolo é " << p << " " << "cm";
+}
