@@ -3,7 +3,7 @@ using namespace std;
 
 int main() {
     int b, h, a, p;
-    cout << "Inserisci la base\n"
+    cout << "Inserisci la base\n";
     cin >> b;
     cout << "Inserisci l'altezza\n";
     cin >> h;
