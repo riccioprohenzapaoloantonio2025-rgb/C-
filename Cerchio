@@ -1,0 +1,11 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    int r, a, c;
+    cout << "Inserisci il raggio\n";
+    cin >> r;
+    a = 3.14*r*r;
+    c = 2*3.14*r;
+    cout << "L'area del cerchio è " << a << " " << "cmq" <<;
+}
